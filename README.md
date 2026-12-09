@@ -110,10 +110,6 @@ The notebook's `TotalProjCost` pivot table produces the following values:
 
 **Note:** Task 1 creates the CSV files used by the later tasks. Run the notebook from its repository directory so the CSV files are saved and loaded from the expected location. If the kernel is restarted, rerun the notebook from the beginning.
 
-## Assignment Reference and Attribution
-
-The task requirements and source dataset definitions are based on the Skillovilla *Capstone Project – Python Fundamentals* brief supplied with this project. The source tables are defined within the notebook; the brief does not provide an external dataset URL.
-
 ## Skills Demonstrated
 
 Python fundamentals | Pandas | NumPy | DataFrame creation | CSV import/export | Missing-value handling | `for` loops | String splitting | DataFrame merging | Conditional logic | Grouping | Pivot tables | Data filtering
